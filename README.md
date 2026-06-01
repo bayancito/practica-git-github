@@ -6,4 +6,4 @@ Carrera: Ingeniería de Sistemas
 
 ## Mi Foto
 
-![Foto personal](images/foto.jpg)
+![Foto personal](images/foto.jpeg)
