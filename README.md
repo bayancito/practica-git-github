@@ -1,2 +1,5 @@
-# practica-git-github
-tareaa
+# Práctica Git y GitHub
+
+Nombre: Brayan Ruiz
+
+Carrera: Ingeniería de Sistemas
